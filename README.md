@@ -1,12 +1,78 @@
-# React + Vite
+## Live Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 **Live Website:** https://ahsan8381.github.io/Gallery-project/
 
-Currently, two official plugins are available:
+# React Image Gallery
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A simple and responsive image gallery built with **React**, **Vite**, **Axios**, and **Tailwind CSS**. The application fetches random images from the Picsum API and displays them in a clean card layout with pagination support.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Fetches images from the Picsum API
+* Responsive card based layout
+* Pagination with Previous and Next buttons
+* Loading indicator while fetching data
+* Built using React functional components and Hooks
+* Fast development environment powered by Vite
+
+## Technologies Used
+
+* React
+* Vite
+* Axios
+* Tailwind CSS
+* JavaScript (ES6+)
+
+
+## Project Structure
+
+```
+src/
+│── components/
+│   └── Card.jsx
+│── App.jsx
+│── main.jsx
+│── index.css
+```
+
+## API Used
+
+The application uses the free Picsum Photos API.
+
+```
+https://picsum.photos/v2/list
+```
+
+Example request:
+
+```
+https://picsum.photos/v2/list?page=1&limit=12
+```
+
+## How It Works
+
+* The application fetches 12 images from the Picsum API.
+* Images are displayed as cards.
+* Clicking the **Next** button loads the next page of images.
+* Clicking the **Previous** button loads the previous page.
+* A loading message is displayed while new images are being fetched.
+
+## Future Improvements
+
+* Disable the Previous button on the first page.
+* Infinite scrolling.
+* Search images by author.
+* Image modal with full screen preview.
+* Skeleton loading animation.
+* Error handling for failed API requests.
+
+
+## Author
+
+Mohd Ahsan
+
+GitHub: https://github.com/Ahsan8381
+
+## License
+
+This project is licensed under the MIT License.
